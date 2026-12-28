@@ -1,0 +1,4 @@
+﻿shot,title,start_frame,end_frame,local_in,local_out,seconds,start_tc,end_tc,project,sequence,preview,contact,action,controls
+SH01,提起充电仓,1,240,1,240,10,00:00:00:00,00:00:09:23,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,低机位扫过接缝，抬升至前侧。手指合拢，带起充电仓。,Wrist、Carry
+SH02,开仓与单耳回位,241,480,1,240,10,00:00:10:00,00:00:19:23,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,仓盖掀开，左耳机离开内托、转动，随后落回原位。,Hinge、Solo
+SH03,关仓与落位,481,720,1,240,10,00:00:20:00,00:00:29:23,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,合盖，放回展台，手撤出，停留在充电仓正面。,Hinge、Wrist、Carry

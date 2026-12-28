@@ -1,0 +1,19 @@
+$ python restore.py ../restore_check --offline ../offline --jobs 4
+PASS Tide ZIP SHA-256 count=363 bytes=5084683765 downloaded=0 reused=363
+PASS Tide files=761 indexed=760 reused=0 missing=0 extra=0 mismatched=0
+$ python verify.py ../restore_check/Tide --ffmpeg F:\ClawHunt_7922\tools\pydeps\imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe
+Windows 10 AMD64 Python 3.12.16 FFmpeg 9.0.2-essentials_build-www.gyan.dev
+PASS SHA-256 760 files excluding SHA256SUMS.txt, exact path set
+PASS 720 PNG 1920x1080 RGB16, SH01-SH03 0001-0240, chunk CRCs
+PASS manifest, shot list, 3 Blender 4.5 scene headers + 1 edit header
+PASS Foley.wav PCM16 stereo 48000 Hz, 1440000 samples/channel
+PASS Tide_v1.0.mp4 1920x1080 H.264 24fps 720 frames 30s AAC stereo 48000 Hz
+PASS 3 shot previews + 10s trial + 30s review, 1680 frames decoded with audio
+PASS Motion.json 720 rows, max switch jump 0, 0 overlaps reported in 446 tested poses
+PASS 9 timecodes + comparisons, reported max MAE at 480w render 0.07132, MP4 0.89035
+PASS Tide #5459 package checks
+$ F:/ClawHunt_7922/tools/blender-4.5.3-windows-x64/blender.exe -b -t 4 --factory-startup --disable-autoexec --python-exit-code 1 -P reopen.py -- ../restore_check/Tide
+PASS SH01 meshes 182 materials 14 bones 9 camera keys 4 cache 0 241 Cycles 12 AgX
+PASS SH02 meshes 182 materials 14 bones 9 camera keys 5 cache 0 241 Cycles 12 AgX
+PASS SH03 meshes 182 materials 14 bones 9 camera keys 5 cache 0 241 Cycles 12 AgX
+PASS VSE 3 x 240 images + 720 frames of audio, relative paths, 1920x1080 24fps

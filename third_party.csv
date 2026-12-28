@@ -1,0 +1,7 @@
+﻿编号,项目,来源及权利主体,应用范围,交付形式,许可及署名说明,核对依据
+A,产品、动作及画面,本单制作方,模型、材质、绑定、镜头、布光、动画、图序和衍生视频,工程、PNG、MP4、JPEG,见 rights.md，无外购模型、贴图或 HDRI,01_project 内独立数据块，contract_files.csv
+B,场景拟音,本单制作方,程序合成环境音和动作音,Python 源文件、PCM WAV、成片 AAC,自制，无采样包、配乐或人声授权项,02_assets/foley.py 与 06_audio/Foley.wav
+C,内置字体 Bfont,Blender 4.5.3 LTS 内置,产品轮廓文字、刻度或方向标记,工程引用内置字体，图像中为渲染结果,不单独分发字体。保留 Blender 自身的版权和许可说明,在字体数据块核对 <builtin>。参阅 Blender 发行包版权说明及 https://www.blender.org/about/license/
+D,Consolas,Microsoft，字型设计 Luc(as) de Groot,仅联系表和复核图的帧号及说明,已栅格化的 JPEG 图注，未附字体,仅交图像输出，不授予提取、嵌入或转发字体软件的权利,https://learn.microsoft.com/en-us/typography/font-list/consolas ｜ https://learn.microsoft.com/en-us/typography/fonts/font-faq
+E,制作与核验工具,Blender、FFmpeg、Python、NumPy、Pillow 各自项目,编辑、编码、生成拟音及制作预览,不随项目分发程序或安装包,保留各软件原许可。工程打开无第三方扩展依赖,08_preview/Checks/Production.txt
+F,其他第三方素材,无,无买家文件、第三方录音、成品模型、外部字体文件、图库素材或商标图样,无,无额外署名或再许可项目,manifest.json 的文件清单

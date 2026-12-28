@@ -1,0 +1,7 @@
+﻿系列,项目,题材,用途,版本,文件,镜头,正片起帧,正片止帧,文件起帧,文件止帧,实际秒数,fps,分辨率,软件,源渲染,剪辑及外部后期,编码,结算范围,审片状态
+BB-0305/2730,Tide,无线耳机,送审成片,v1.0,07_output/Tide_v1.0.mp4,SH01–SH03,1,720,1,720,30,24,1920×1080,Blender 4.5.3 LTS,Cycles / 12 / AgX Medium High Contrast,Blender VSE，FFmpeg 封装编码，无外部后期工程,H.264 / AAC 48 kHz 立体声,按客户验收有效秒数,待客户确认
+BB-0305/2730,Tide,无线耳机,试片,v0.1,08_preview/Trial_v0.1.mp4,SH02,241,480,1,240,10,24,1280×720,Blender 4.5.3 LTS,Cycles / 12 / AgX Medium High Contrast,Blender VSE，FFmpeg 封装编码，无外部后期工程,H.264 / AAC 48 kHz 立体声,不重复计费,待客户确认
+BB-0305/2730,Tide,无线耳机,完整初版,v0.9,08_preview/Review_v0.9.mp4,SH01–SH03,1,720,1,720,30,24,1280×720,Blender 4.5.3 LTS,Cycles / 12 / AgX Medium High Contrast,Blender VSE，FFmpeg 封装编码，无外部后期工程,H.264 / AAC 48 kHz 立体声,不重复计费,待客户确认
+BB-0305/2730,Tide,无线耳机,低码率小样,v1.0,08_preview/SH01.mp4,SH01,1,240,1,240,10,24,960×540,Blender 4.5.3 LTS,Cycles / 12 / AgX Medium High Contrast,Blender VSE，FFmpeg 封装编码，无外部后期工程,H.264 / AAC 48 kHz 立体声,不重复计费,待客户确认
+BB-0305/2730,Tide,无线耳机,低码率小样,v1.0,08_preview/SH02.mp4,SH02,241,480,1,240,10,24,960×540,Blender 4.5.3 LTS,Cycles / 12 / AgX Medium High Contrast,Blender VSE，FFmpeg 封装编码，无外部后期工程,H.264 / AAC 48 kHz 立体声,不重复计费,待客户确认
+BB-0305/2730,Tide,无线耳机,低码率小样,v1.0,08_preview/SH03.mp4,SH03,481,720,1,240,10,24,960×540,Blender 4.5.3 LTS,Cycles / 12 / AgX Medium High Contrast,Blender VSE，FFmpeg 封装编码，无外部后期工程,H.264 / AAC 48 kHz 立体声,不重复计费,待客户确认
